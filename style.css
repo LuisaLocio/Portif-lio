@@ -1,0 +1,94 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.5;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+header {
+    background-color: #6a0dad;
+    padding: 10px 0;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 5px 10px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    background-color: #9370db;
+}
+
+section {
+    max-width: 800px;
+    margin: 30px auto;
+    padding: 20px;
+    background-color: white;
+}
+
+h1 {
+    font-size: 2.2rem;
+    margin-bottom: 10px;
+    color: #6a0dad;
+}
+
+h2 {
+    font-size: 1.8rem;
+    margin-bottom: 15px;
+    border-bottom: 1px solid #9370db;
+    padding-bottom: 5px;
+    color: #6a0dad
+}
+
+h3 {
+    font-size: 1.2rem;
+    margin-top: 15px;
+    margin-bottom: 5px;
+    color: #6a0dad;
+}
+
+p {
+    margin-bottom: 10px;
+    text-align: left;
+}
+
+#hobbies div,
+#preferencias div {
+    margin-bottom: 15px;
+    padding-left: 10px;
+    border-left: 2px solid #6a0dad;
+}
+
+#inicio {
+    text-align: center;
+    padding: 50px 20px;
+    background-color: #ede7f6;
+}
+
+.tamanho-1 {
+    width: px;
+    height: 250px;
+}
+
+.tamanho-2 {
+    width: px;
+    height: 250px;
+}
+
+.tamanho-3 {
+    width: 300px;
+    height: px;
+}
